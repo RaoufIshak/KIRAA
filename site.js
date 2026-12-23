@@ -19,8 +19,8 @@ else if (phone && EMAIL) {
 }
 form.addEventListener("submit", e => {
   e.preventDefault();
-  const text = "Bonjour, je suis " + form.nom.value.trim() + " (" + form.act.value + "). " + (form.msg.value.trim() || "Je souhaite une démo.");
-  if (phone) window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(text), "_blank", "noopener");
-  else if (EMAIL) location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Demande de démo") + "&body=" + encodeURIComponent(text);
+  const text = "Bonjour, je suis " + form.nom.value.trim() + " (" + form.parc.value.toLowerCase() + " voitures). Je souhaite essayer KIRAA. " + form.msg.value.trim();
+  if (phone) window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(text.trim()), "_blank", "noopener");
+  else if (EMAIL) location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Demande de démo KIRAA") + "&body=" + encodeURIComponent(text);
   else info.textContent = "Le contact n'est pas encore configuré : ajoutez votre numéro dans config.js.";
 });

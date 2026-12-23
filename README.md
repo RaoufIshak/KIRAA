@@ -1,5 +1,5 @@
-# Idara
+# KIRAA
 
-Site vitrine des logiciels de gestion Idara.
+Site de KIRAA, logiciel de gestion pour agences de location de voitures.
 
 Numéro WhatsApp et e-mail : fichier `config.js`.
