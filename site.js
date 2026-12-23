@@ -1,6 +1,14 @@
 "use strict";
 document.getElementById("an").textContent = Math.max(2026, new Date().getFullYear());
 
+// Démo en ligne : boutons affichés seulement si l'adresse est renseignée dans config.js
+if (typeof DEMO !== "undefined" && /^https:\/\//.test(DEMO)) {
+  const base = DEMO.replace(/\/+$/, "");
+  document.querySelectorAll("[data-demo]").forEach(a => { a.href = base + "/demo/"; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Essayer la démo"; });
+  document.querySelectorAll("[data-hint]").forEach(x => { x.hidden = false; });
+  fetch(base + "/etat/", { mode: "no-cors" }).catch(() => {});  // réveille la démo pendant que le visiteur lit la page
+}
+
 // Captures de KIRAA
 const tabs = document.querySelectorAll(".tabs button"), view = document.getElementById("view"), shot = document.getElementById("tabimg");
 tabs.forEach(b => b.addEventListener("click", () => {
