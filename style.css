@@ -47,3 +47,5 @@ footer{background:var(--g9);color:#bbf7d0;padding:34px 0;font-size:14px}
 @media(max-width:700px){.hero{padding-top:128px}.nav{padding:18px 20px}.nav nav{width:100%;justify-content:space-between;gap:10px;font-size:14px}.wrap{padding:0 20px}.block{padding:64px 0}.hero .desk{display:none}.stage{margin-top:44px}.hero .phone{position:static;display:block;width:min(290px,80%);margin:0 auto}.btns .btn{flex:1 1 100%}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:700px){.shot.soft{overflow-x:auto}.shot.soft img{width:720px;max-width:none}}
+.back{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:center}.back .sub{margin-bottom:0}.back .three{grid-template-columns:minmax(0,1fr)}
+@media(max-width:860px){.back{grid-template-columns:minmax(0,1fr)}}@media(max-width:700px){.back .shot.soft img{width:100%}}
